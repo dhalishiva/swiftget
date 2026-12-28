@@ -1,0 +1,37 @@
+.surface { background-color: #ffffff; color: #1c243b; font-family: "Ubuntu", "DejaVu Sans", sans-serif; font-size: 14px; }
+.bar { background-color: #ffffff; border-bottom: 1px solid #e3e7ef; padding: 15px 22px; }
+.brand { font-size: 22px; font-weight: bold; color: #192142; }
+.title { font-size: 23px; font-weight: bold; color: #17223b; }
+.sidebar { background-color:#f6f7fb; border-right: 1px solid #e3e7ef; padding: 14px 12px 14px; }
+.caption { font-size: 11px; font-weight: bold; color: #717b93; padding: 4px 12px; }
+.sub { color: #69758a; font-size: 13px; }
+.small { font-size: 12px; color:#66728b; }
+.bold { color: #202b45; font-weight: bold; }
+.focus { color: #4646cf; font-weight: bold; }
+.success { color: #087c66; }
+.danger { color: #bf3348; }
+.control { background-image:none; background-color:transparent; border:1px solid transparent; box-shadow:none; text-shadow:none; border-radius:7px; color:#44506a; padding: 7px 10px; }
+.control:hover { background-color:#edf0f8; color:#252b67; }
+.control:focus { border-color:#a6adee; }
+.control:disabled { opacity:0.5; }
+.compact { padding: 6px; }
+.outlined { border-color:#dde1ea; background-color:white; }
+.primary { background-color: #504cdc; color:#ffffff; font-weight:bold; padding: 8px 15px; }
+.primary:hover { background-color:#3c39c3; color:#ffffff; }
+.nav { padding: 6px 11px; }
+.selected, .selected:hover { color: #423ec6; background-color:#e5e7ff; font-weight:bold; }
+.count { font-size:12px; }
+.sheet { background-color:#ffffff; }
+.heading { padding: 23px 26px 17px; }
+.item { border-bottom:1px solid #ebedf4; padding:18px 24px; }
+.item:hover { background-color:#fafbff; }
+.item.chosen, .item.chosen:hover { background-color:#eef0ff; box-shadow:inset 3px 0 #504cdc; }
+.bottom { border-top:1px solid #e4e7ee; padding: 12px 22px; background-color:#fafbfe; }
+.search { background-image:none; background-color:#f5f6fa; color:#25324e; border:1px solid #eceef4; box-shadow:none; border-radius:7px; padding: 6px 10px; }
+.search:focus { border-color:#a6adee; }
+.review-entry { color:#1c2840; background-image:none; background-color:#f8f9fc; border:1px solid #dce1ee; padding:8px 10px; border-radius:7px; box-shadow:none; }
+.review-entry:focus { border-color:#6462e5; background-color:white; }
+.track trough, .track progress { min-height:5px; border:0; background-image:none; border-radius:4px; }
+.track trough { background-color:#eaedfa; }
+.track progress { background-color:#5557e7; }
+.stopped progress { background-color:#acb4ca; }

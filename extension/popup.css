@@ -1,0 +1,26 @@
+* { box-sizing:border-box }
+body { margin:0; width:340px; color:#192340; font:14px/1.45 Ubuntu,Arial,sans-serif }
+header, .switch { display:flex; align-items:center; gap:10px }
+header { padding:16px 19px; border-bottom:1px solid #e7eaf4 }
+h1 { margin:0; font-size:20px; letter-spacing:-.5px }
+#status { font-size:12px; margin-left:auto; border-radius:20px; background:#f2f4fa; padding:4px 9px }
+#status.ready { background:#e2f7f1; color:#087763 }
+main { padding:18px 20px }
+label { font-weight:600 }
+input[type=url],button { display:block; width:100%; font:inherit; padding:10px 12px; border:1px solid #dce0eb; color:inherit; border-radius:8px; margin-top:8px }
+input:focus { outline:2px solid #8682f9 }
+button { background:#504cdc; border-color:#504cdc; color:white; font-weight:600; cursor:pointer }
+button:hover { background:#3c39c3 }
+button:disabled { opacity:.6; cursor:wait }
+p { font-size:13px; color:#606d86; margin:10px 0 0; overflow-wrap:anywhere }
+section { border-top:1px solid #e7eaf4; margin:14px 0 10px; padding:13px 0 0 }
+.switch { justify-content:space-between; cursor:pointer }
+.switch input { appearance:none; margin:0; width:35px; height:20px; border-radius:24px; background:#c2c8d8; padding:3px; cursor:pointer }
+.switch input:before { display:block; content:""; width:14px; height:14px; border-radius:50%; background:white }
+.switch input:checked { background:#504cdc }
+.switch input:checked:before { transform:translateX(15px) }
+#open { background:white; color:#4945c9; border:none; padding:6px }
+#open:hover { background:#f4f4fe }
+#open span { margin-left:4px }
+#feedback { color:#097561 }
+#feedback.error { color:#ad2547 }

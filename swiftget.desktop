@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=SwiftGet
+GenericName=Download Manager
+Comment=Queue, pause and resume file downloads
+Exec=/usr/bin/swiftget
+Icon=swiftget
+Terminal=false
+Categories=Network;FileTransfer;
+Keywords=download;manager;transfer;
+StartupNotify=true

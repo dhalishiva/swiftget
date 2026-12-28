@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SwiftGet</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header><img src="icon48.png" width="33" height="33" alt=""><h1>SwiftGet</h1>
+<span id="status">Checking…</span></header>
+<main>
+<form>
+<label for="url">Download link</label>
+<input type="url" id="url" placeholder="https://example.com/file.zip" required autofocus>
+<button id="send" type="submit">Review in SwiftGet</button>
+</form>
+<p id="feedback" role="status" hidden></p>
+<p>Or right-click a link and choose <strong>Download with SwiftGet</strong>.</p>
+<section>
+<label class="switch">Use SwiftGet for downloads<input id="capture" type="checkbox"></label>
+<p>Confirm the file name and folder in SwiftGet before starting. Turn off to save in Chrome.</p>
+</section>
+<section>
+<label class="switch">Show video download button<input id="video" type="checkbox"></label>
+<p>On YouTube and other video players. Download only videos you have permission to save.</p>
+</section>
+<button type="button" id="open">Open download manager <span>↗</span></button>
+</main>
+<script src="popup.js"></script>
+</body>
+</html>

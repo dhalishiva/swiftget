@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "88",
+  "name": "SwiftGet for Chrome",
+  "description": "Route downloads to SwiftGet and add a download button to web video players.",
+  "version": "1.2.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwyzHB+C5R3B6mSfrs0WdRC1oPx+ACoJq/T1stcepTKocZnvtz2Y/SFqhQPks+oVIeyGFW02TZHxX3XeRSHylg18ov5nH1LQYcftdHiXGUFfkHZ8jcEizOezODWyZCwiqFM0rPJLvy0MTcm33hI/CCpp1yfRZrK1R3E874lkvEGF0WAqIlHDFNNZ5x1kOIgACPrAiE91g1lsAte3GibO2AHk8QXmsjhzw/AX5ym4tnmmL7h/yWRmR4FcCOxsxJUoK+F+7tBFnOTp+xTrw57jkDiDq2a5icnbWyHPvh/58uTTPrR6FJ0o0J9tu2iXHePnVe87Yaq7hjnQpWxS7w3I+dQIDAQAB",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SwiftGet"
+  },
+  "permissions": [
+    "contextMenus",
+    "nativeMessaging",
+    "storage",
+    "downloads"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "player.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ]
+}

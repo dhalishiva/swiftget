@@ -1,0 +1,7 @@
+{
+  "name": "io.swiftget.bridge",
+  "description": "SwiftGet download manager",
+  "path": "/usr/share/swiftget/app/bridge.py",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://fnloammhflehhkifehngoifjeekmfngg/"]
+}
